@@ -8,8 +8,10 @@
 // school in Asadabad, Kunar; three cards along the bottom cover Taiwan's
 // nuclear referendum, the Los Angeles quake and the Davis Cup final; the
 // foot ticker rounds up the US Air Force cloud hack, the Hormuz tanker
-// mines and Macy's 100th parade. Every word on the page was set by the
-// drawing program, so the image carries no photograph and no real face.
+// mines, Macy's 100th parade and Netanyahu offering a rival the
+// premiership first — the last shortened to "PM job" so the line fits the
+// page. Every word on the page was set by the drawing program, so the
+// image carries no photograph and no real face.
 //
 // This program checks the image and copies it unchanged to
 // /output/entry.png (or $MAKEFUN_OUTPUT_DIR when set). It reads nothing
